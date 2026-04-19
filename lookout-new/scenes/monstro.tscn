@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://kaougj8c0wmt"]
+
+[ext_resource type="Script" uid="uid://dofoqnrk33005" path="res://node_2d.gd" id="1_opnnd"]
+
+[node name="Monstro" type="Node2D" unique_id=1065558126 groups=["bixo"]]
+script = ExtResource("1_opnnd")
